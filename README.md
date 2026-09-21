@@ -14,8 +14,9 @@ Important references for learning AI and Machine Learning can be
 # Project Proposals Guide
 1. [Project proposal assignment](https://github.com/pattichis/projects/blob/main/proposal.md)
 2. [Check if you can run your project on your computer](https://www.canirun.ai/)
-3. See notes above on how to access different guides for the project.
-4. You can see sample projects at the end of this document.
+3. [Conduct a review of your paper using AI agent from Stanford](https://paperreview.ai/)
+4. See notes above on how to access different guides for the project.
+5. You can see sample projects at the end of this document.
 
 # Project assignments
 Requirements for project proposals, midterm presentations, and final presentations can be found in [project assignments webpage](https://github.com/pattichis/projects/blob/main/project-assignment.md). This readme file contains how-to tutorials to help you develop your project. Example projects are given at the end of this document.
