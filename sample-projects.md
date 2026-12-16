@@ -3,8 +3,8 @@
 # Example Project: Describe a dataset with GitHub access
 
 ## High Performance Computing Project
-This link provides tutorial information on how to run a diffusion model to generate medical images using Easely
-[Louis Carillo's demo project](https://github.com/carrilloluis25/ECE_551_problems_ML/tree/main).
+This link provides tutorial information on how to run a diffusion model to generate medical images using 
+[Louis Carillo's demo project](https://github.com/carrilloluis25/ECE_551_problems_ML/tree/main) on Easely at UNM.
 
 ## Professional dataset website example
 This link shows a nice example of how to share a dataset with proper licensing from the
